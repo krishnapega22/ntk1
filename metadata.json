@@ -1,0 +1,8 @@
+{
+  "name": "NTK Creative AI - Systems Agency Portal & Stack Architecture",
+  "description": "NTK Creative AI agency portal and engineering architecture hub. Custom Web Apps, CRM, Operations Management Portals, SEO, Microsites, Voice Agents, and Chatbots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
